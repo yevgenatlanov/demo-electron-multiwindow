@@ -1,0 +1,116 @@
+{
+  "name": "demo-app-electron",
+  "author": "Yevhenii Atlanov",
+  "version": "0.1.1",
+  "private": true,
+  "main": "main/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:next\" \"npm run dev:electron\"",
+    "dev:next": "next dev -p 3001",
+    "dev:electron": "NODE_ENV=development wait-on http://localhost:3001 && NODE_ENV=development electron .",
+    "dev:server": "node start-server.js",
+    "dev:all": "concurrently \"npm run dev:next\" \"npm run dev:server\"",
+    "build": "next build && electron-builder",
+    "build:app": "next build",
+    "build:electron": "electron-builder",
+    "build:win": "next build && electron-builder --win",
+    "build:mac": "next build && electron-builder --mac",
+    "build:linux": "next build && electron-builder --linux",
+    "start": "next start",
+    "start:prod": "NODE_ENV=production electron .",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@radix-ui/react-dialog": "^1.1.13",
+    "@radix-ui/react-label": "^2.1.6",
+    "@radix-ui/react-separator": "^1.1.6",
+    "@radix-ui/react-slot": "^1.2.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.510.0",
+    "next": "15.3.2",
+    "next-intl": "^4.1.0",
+    "next-themes": "^0.4.6",
+    "postcss": "^8.5.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.5.0",
+    "recharts": "^2.15.3",
+    "sonner": "^2.0.3",
+    "tailwind-merge": "^3.3.0",
+    "ws": "^8.18.3",
+    "zustand": "^5.0.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4.1.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "concurrently": "^9.2.0",
+    "electron": "^37.2.6",
+    "electron-builder": "^26.0.12",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.2",
+    "tailwindcss": "^4.1.6",
+    "typescript": "^5",
+    "wait-on": "^8.0.4"
+  },
+  "build": {
+    "appId": "com.atlanov.demo-app",
+    "productName": "Demo App",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main/**/*",
+      "preload/**/*",
+      ".next/**/*",
+      "package.json",
+      "next.config.ts",
+      "node_modules/next/**/*",
+      "node_modules/@next/**/*",
+      "node_modules/react/**/*",
+      "node_modules/react-dom/**/*",
+      "node_modules/styled-jsx/**/*",
+      "node_modules/@swc/**/*",
+      "node_modules/scheduler/**/*",
+      "!node_modules/**/test/**/*",
+      "!node_modules/**/tests/**/*",
+      "!node_modules/**/*.md"
+    ],
+    "mac": {
+      "category": "public.app-category.developer-tools",
+      "target": [
+        {
+          "target": "default",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ]
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "../electron-app/build/icon.ico"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}

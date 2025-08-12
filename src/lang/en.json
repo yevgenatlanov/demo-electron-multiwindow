@@ -1,0 +1,162 @@
+{
+  "blog": {
+    "title": "Blog Posts",
+    "subtitle": "Thoughts, ideas, and stuff I find interesting",
+    "searchPlaceholder": "Search articles...",
+    "noResults": "No articles found",
+    "tryAdjusting": "Try adjusting your search or filters",
+    "clearFilters": "Clear All Filters",
+    "showMore": "Show {0} More",
+    "moreArticles": "More Articles",
+    "showLess": "Show Less",
+    "readMore": "Read More",
+    "toasts": {
+      "refreshing": "Refreshing blog posts..."
+    },
+    "stats": {
+      "totalPosts": "Total Posts",
+      "totalViews": "Total Views",
+      "totalLikes": "Total Likes",
+      "publishedArticles": "Published articles",
+      "acrossAllPosts": "Across all posts",
+      "communityEngagement": "Community engagement"
+    },
+    "sorting": {
+      "newestFirst": "Newest First",
+      "oldestFirst": "Oldest First"
+    },
+    "management": {
+      "title": "Blog Management",
+      "searchPlaceholder": "Search posts by title, content, or author...",
+      "sortByDate": "Sort by Date",
+      "sortByViews": "Sort by Views",
+      "sortByLikes": "Sort by Likes",
+      "refresh": "Refresh"
+    },
+    "noPostsFound": {
+      "title": "No posts found",
+      "tryAdjusting": "Try adjusting your search or filters",
+      "connecting": "Connecting to server..."
+    }
+  },
+  "dashboard": {
+    "title": "Live Dashboard",
+    "buttons": {
+      "ping": "Ping",
+      "refresh": "Refresh",
+      "simulate": "Simulate"
+    },
+    "toasts": {
+      "pingSent": "Ping sent to server",
+      "refreshing": "Refreshing dashboard data...",
+      "simulating": "Simulating new activity..."
+    },
+    "metrics": {
+      "activeUsers": "Active Users",
+      "revenue": "Revenue",
+      "orders": "Orders",
+      "conversionRate": "Conversion Rate",
+      "liveData": "Live data from WebSocket"
+    },
+    "revenueChart": {
+      "title": "Revenue Chart",
+      "noData": "No revenue data yet",
+      "dataWillAppear": "Data will appear as metrics update",
+      "openInNewWindow": "Open in New Window"
+    },
+    "activity": {
+      "title": "Recent Activity",
+      "noActivities": "No activities yet. Click 'Simulate' to generate some!",
+      "noConnection": "Connect to WebSocket to see live activities"
+    }
+  },
+  "list": {
+    "title": "Users List",
+    "refresh": "Refresh",
+    "toasts": {
+      "refreshing": "Refreshing users data..."
+    },
+    "stats": {
+      "totalUsers": "Total Users",
+      "activeUsers": "Active Users",
+      "newUsers": "New Users Today",
+      "liveData": "Live data from WebSocket",
+      "allRegisteredUsers": "All registered users",
+      "currentlyActive": "Currently active",
+      "connection": "Connection",
+      "live": "Live",
+      "offline": "Offline",
+      "realTime": "Real-time",
+      "cached": "Cached",
+      "dataSource": "Data source"
+    },
+    "userManagement": "User Management",
+    "searchPlaceholder": "Search users by name or email...",
+    "usersCount": "Users ({0})",
+    "tableHeaders": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "created": "Created"
+    },
+    "noUsers": "No users found",
+    "connectingToServer": "Connecting to server...",
+    "connectWebSocket": "Connect to WebSocket to see live user data"
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "welcome": "Welcome",
+      "signInDescription": "Sign in to see Demo",
+      "username": "Username",
+      "password": "Password",
+      "usernamePlaceholder": "Enter username",
+      "passwordPlaceholder": "Enter password",
+      "loginButton": "Sign in",
+      "loggingIn": "Signing in...",
+      "loginFailed": "Login failed. Please try again.",
+      "loginSuccess": "Login successful! Redirecting...",
+      "invalidCredentials": "Invalid credentials. Use: demo / demo",
+      "demoCredentials": "Demo Credentials: demo/demo"
+    }
+  },
+  "hero": {
+    "title": "Hi Almato,",
+    "subtitle": "I am Demo App",
+    "description": "A demo desktop application built with Electron, Next.js, SQLite, and WebSocket for some real-time data synchronization.",
+    "downloadTitle": "Download for your platform:",
+    "downloadMac": "Mac",
+    "downloadWindows": "Windows",
+    "downloadLinux": "Linux",
+    "features": {
+      "realtime": {
+        "title": "Real-time Updates",
+        "description": "Instant data synchronization with WebSocket technology."
+      },
+      "database": {
+        "title": "Local Database",
+        "description": "SQLite integration for fast, reliable local data storage."
+      },
+      "crossPlatform": {
+        "title": "Cross-platform",
+        "description": "Native desktop experience on Windows, macOS, and Linux."
+      }
+    }
+  },
+  "status": {
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "error": "Error"
+  },
+  "navbar": {
+    "home": "Home",
+    "blog": "Blog",
+    "dashboard": "Dashboard",
+    "userList": "User List",
+    "newWindow": "New Window",
+    "login": "Login",
+    "logout": "Logout",
+    "appTitle": "Demo App"
+  }
+}

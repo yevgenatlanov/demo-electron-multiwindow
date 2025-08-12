@@ -1,0 +1,227 @@
+{
+  "and": "und",
+  "navigation": {
+    "projects": "PROJEKTE",
+    "experience": "ERFAHRUNG",
+    "skills": "FÄHIGKEITEN",
+    "blog": "BLOG"
+  },
+  "header": {
+    "title": "Full Stack Entwickler | Typescript, Web3, ML",
+    "intro1": "Full-Stack Entwickler mit über 10 Jahren Erfahrung, spezialisiert auf Full-Cycle-Entwicklung in NodeJS, React.js, TypeScript.",
+    "intro2": "In meiner Freizeit lerne ich Python und Golang und arbeite an meinem ML-Projekt Cashnews und E-Commerce-Projekt Dropster."
+  },
+  "experience": {
+    "title": "Berufserfahrung",
+    "subtitle": "Meine berufliche Reise durch die Tech-Branche",
+    "searchPlaceholder": "Nach Rolle oder Technologie suchen",
+    "noResults": "Keine Erfahrungen passen zu deiner Suche",
+    "clearSearch": "Suche löschen",
+    "showMore": "{0} weitere anzeigen",
+    "showLess": "Weniger anzeigen",
+    "badges": {
+      "remote": "Remote",
+      "hybrid": "Hybrid",
+      "onsite": "Vor Ort",
+      "mixed": "Gemischt"
+    },
+    "details": {
+      "keyAchievements": "WICHTIGE ERFOLGE",
+      "technologies": "TECHNOLOGIEN"
+    }
+  },
+  "projects": {
+    "title": "Eigene Projekte",
+    "subtitle": "Persönliche Projekte, die ich in meiner Freizeit mache",
+    "viewProject": "Projekt ansehen",
+    "viewCode": "Code ansehen"
+  },
+  "skills": {
+    "title": "Fähigkeiten",
+    "subtitle": "Technologien, mit denen ich vertraut bin",
+    "searchPlaceholder": "Fähigkeiten suchen...",
+    "noResults": "Keine Fähigkeiten entsprechen deinen Kriterien",
+    "clearFilters": "Filter löschen",
+    "allSkills": "Alle Fähigkeiten",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Datenbank",
+      "devops": "DevOps",
+      "cloud": "Cloud",
+      "languages": "Sprachen",
+      "frameworks": "Frameworks",
+      "tools": "Tools",
+      "mobile": "Mobile",
+      "design": "Design",
+      "ai": "KI/ML"
+    }
+  },
+  "blog": {
+    "title": "Blog-Beiträge",
+    "subtitle": "Gedanken, Ideen und Dinge, die ich interessant finde",
+    "searchPlaceholder": "Artikel suchen...",
+    "noResults": "Keine Artikel gefunden",
+    "tryAdjusting": "Versuche deine Suche oder Filter anzupassen",
+    "clearFilters": "Alle Filter löschen",
+    "showMore": "{0} weitere anzeigen",
+    "moreArticles": "Weitere Artikel",
+    "showLess": "Weniger anzeigen",
+    "readMore": "Weiterlesen",
+    "toasts": {
+      "refreshing": "Blog-Beiträge werden aktualisiert..."
+    },
+    "stats": {
+      "totalPosts": "Gesamt Beiträge",
+      "totalViews": "Gesamt Aufrufe",
+      "totalLikes": "Gesamt Likes",
+      "publishedArticles": "Veröffentlichte Artikel",
+      "acrossAllPosts": "Über alle Beiträge",
+      "communityEngagement": "Community-Engagement"
+    },
+    "sorting": {
+      "newestFirst": "Neueste zuerst",
+      "oldestFirst": "Älteste zuerst"
+    },
+    "management": {
+      "title": "Blog-Verwaltung",
+      "searchPlaceholder": "Beiträge nach Titel, Inhalt oder Autor suchen...",
+      "sortByDate": "Nach Datum sortieren",
+      "sortByViews": "Nach Aufrufen sortieren",
+      "sortByLikes": "Nach Likes sortieren",
+      "refresh": "Aktualisieren"
+    },
+    "noPostsFound": {
+      "title": "Keine Beiträge gefunden",
+      "tryAdjusting": "Versuche deine Suche oder Filter anzupassen",
+      "connecting": "Verbindung zum Server..."
+    }
+  },
+  "dashboard": {
+    "title": "Live Dashboard",
+    "buttons": {
+      "ping": "Ping",
+      "refresh": "Aktualisieren",
+      "simulate": "Simulieren"
+    },
+    "toasts": {
+      "pingSent": "Ping an Server gesendet",
+      "refreshing": "Dashboard-Daten werden aktualisiert...",
+      "simulating": "Neue Aktivität wird simuliert..."
+    },
+    "metrics": {
+      "activeUsers": "Aktive Benutzer",
+      "revenue": "Umsatz",
+      "orders": "Bestellungen",
+      "conversionRate": "Conversion Rate",
+      "liveData": "Live-Daten von WebSocket"
+    },
+    "revenueChart": {
+      "title": "Umsatz-Diagramm",
+      "noData": "Noch keine Umsatzdaten",
+      "dataWillAppear": "Daten erscheinen, wenn Metriken aktualisiert werden",
+      "openInNewWindow": "In neuem Fenster öffnen"
+    },
+    "activity": {
+      "title": "Letzte Aktivitäten",
+      "noActivities": "Noch keine Aktivitäten. Klicke 'Simulieren', um welche zu erstellen!",
+      "noConnection": "Mit WebSocket verbinden, um Live-Aktivitäten zu sehen"
+    }
+  },
+  "list": {
+    "title": "Benutzerliste",
+    "refresh": "Aktualisieren",
+    "toasts": {
+      "refreshing": "Benutzerdaten werden aktualisiert..."
+    },
+    "stats": {
+      "totalUsers": "Gesamt Benutzer",
+      "activeUsers": "Aktive Benutzer",
+      "newUsers": "Neue Benutzer heute",
+      "liveData": "Live-Daten von WebSocket",
+      "allRegisteredUsers": "Alle registrierten Benutzer",
+      "currentlyActive": "Derzeit aktiv",
+      "connection": "Verbindung",
+      "live": "Live",
+      "offline": "Offline",
+      "realTime": "Echtzeit",
+      "cached": "Zwischengespeichert",
+      "dataSource": "Datenquelle"
+    },
+    "userManagement": "Benutzerverwaltung",
+    "searchPlaceholder": "Benutzer nach Name oder E-Mail suchen...",
+    "usersCount": "Benutzer ({0})",
+    "tableHeaders": {
+      "name": "Name",
+      "email": "E-Mail",
+      "role": "Rolle",
+      "status": "Status",
+      "created": "Erstellt"
+    },
+    "noUsers": "Keine Benutzer gefunden",
+    "connectingToServer": "Verbindung zum Server wird hergestellt...",
+    "connectWebSocket": "Mit WebSocket verbinden, um Live-Benutzerdaten zu sehen"
+  },
+  "auth": {
+    "login": {
+      "title": "Anmelden",
+      "welcome": "Willkommen",
+      "signInDescription": "Melde dich an, um die Demo zu sehen",
+      "username": "Benutzername",
+      "password": "Passwort",
+      "usernamePlaceholder": "Benutzername eingeben",
+      "passwordPlaceholder": "Passwort eingeben",
+      "loginButton": "Anmelden",
+      "loggingIn": "Anmeldung läuft...",
+      "loginFailed": "Anmeldung fehlgeschlagen. Bitte versuche es erneut.",
+      "loginSuccess": "Anmeldung erfolgreich! Weiterleitung...",
+      "invalidCredentials": "Ungültige Anmeldedaten. Verwende: demo / demo",
+      "demoCredentials": "Demo-Anmeldedaten: demo/demo"
+    }
+  },
+  "hero": {
+    "title": "Hallo Almato,",
+    "subtitle": "Ich bin Demo App",
+    "description": "Eine Demo-Desktop-Anwendung, die mit Electron, Next.js, SQLite und WebSocket für Echtzeit-Datensynchronisation entwickelt wurde.",
+    "downloadTitle": "Herunterladen für deine Plattform:",
+    "downloadMac": "Mac",
+    "downloadWindows": "Windows",
+    "downloadLinux": "Linux",
+    "features": {
+      "realtime": {
+        "title": "Echtzeit-Updates",
+        "description": "Sofortige Datensynchronisation mit WebSocket-Technologie."
+      },
+      "database": {
+        "title": "Lokale Datenbank",
+        "description": "SQLite-Integration für schnelle, zuverlässige lokale Datenspeicherung."
+      },
+      "crossPlatform": {
+        "title": "Plattformübergreifend",
+        "description": "Native Desktop-Erfahrung auf Windows, macOS und Linux."
+      }
+    }
+  },
+  "status": {
+    "connected": "Verbunden",
+    "disconnected": "Getrennt",
+    "error": "Fehler"
+  },
+  "navbar": {
+    "home": "Startseite",
+    "blog": "Blog",
+    "dashboard": "Dashboard",
+    "userList": "Benutzerliste",
+    "newWindow": "Neues Fenster",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "appTitle": "Demo App"
+  },
+  "common": {
+    "clear": "Löschen",
+    "filteredBy": "Gefiltert nach:",
+    "backToTop": "Nach oben",
+    "changeLanguage": "Sprache ändern",
+    "toggleTheme": "Design ändern"
+  }
+}
